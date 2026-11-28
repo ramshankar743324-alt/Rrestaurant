@@ -1,0 +1,176 @@
+
+/* ===== HEADER ===== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  background: #ffffff;
+  box-shadow: 0 3px 15px rgba(23, 59, 53, 0.08);
+}
+
+.header-container {
+  width: 100%;
+  max-width: 1400px;
+  min-height: 82px;
+  margin: 0 auto;
+  padding: 14px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.header-logo {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  color: #173b35;
+  font-size: 27px;
+  font-weight: 800;
+  text-decoration: none;
+  line-height: 1.1;
+}
+
+.header-logo span {
+  color: #d9a441;
+  display: inline;
+}
+
+.header-logo small {
+  margin-top: 5px;
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #788078;
+  font-weight: 600;
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 25px;
+}
+
+.nav-link {
+  position: relative;
+  padding: 10px 0;
+  color: #34423b;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #c18b28;
+}
+
+.nav-link.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 2px;
+  height: 2px;
+  background: #d9a441;
+}
+
+.header-admin-btn {
+  display: inline-block;
+  padding: 12px 17px;
+  border-radius: 7px;
+  background: #173b35;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s;
+  white-space: nowrap;
+}
+
+.header-admin-btn:hover {
+  background: #28584c;
+}
+
+.menu-toggle {
+  display: none;
+  border: none;
+  background: #173b35;
+  color: #ffffff;
+  border-radius: 6px;
+  padding: 9px 12px;
+  font-size: 23px;
+  cursor: pointer;
+}
+
+/* ===== TABLET ===== */
+@media (max-width: 900px) {
+  .header-container {
+    padding: 14px 4%;
+    gap: 15px;
+  }
+
+  .header-nav {
+    gap: 14px;
+  }
+
+  .nav-link {
+    font-size: 13px;
+  }
+
+  .header-admin-btn {
+    padding: 10px 12px;
+  }
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 650px) {
+  .header-container {
+    min-height: 72px;
+    padding: 12px 5%;
+    flex-wrap: wrap;
+  }
+
+  .header-logo {
+    font-size: 24px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .header-nav {
+    display: none;
+    width: 100%;
+    align-items: stretch;
+    flex-direction: column;
+    gap: 5px;
+    padding: 12px 0 8px;
+  }
+
+  .header-nav.menu-open {
+    display: flex;
+  }
+
+  .nav-link {
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 14px;
+  }
+
+  .nav-link.active {
+    background: #f5f3eb;
+  }
+
+  .nav-link.active::after {
+    display: none;
+  }
+
+  .header-admin-btn {
+    text-align: center;
+    margin-top: 8px;
+    padding: 13px;
+  }
+}

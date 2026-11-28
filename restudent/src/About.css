@@ -1,0 +1,309 @@
+
+/* ===== ABOUT PAGE ===== */
+.about-page {
+  font-family: Arial, sans-serif;
+  color: #26332e;
+  background: #fff;
+}
+
+.about-page * {
+  box-sizing: border-box;
+}
+
+.about-page a {
+  text-decoration: none;
+}
+
+.about-header {
+  padding: 18px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  background: white;
+}
+
+.about-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 45px;
+  padding: 65px 7%;
+  background: #faf7f0;
+}
+
+.about-label {
+  color: #bd8829;
+  letter-spacing: 2px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.about-hero-content h1 {
+  font-size: clamp(38px, 5vw, 58px);
+  line-height: 1.15;
+  color: #173b35;
+}
+
+.about-hero-content h1 span {
+  color: #c18b28;
+}
+
+.about-hero-content > p:not(.about-label) {
+  color: #69736d;
+  line-height: 1.9;
+  margin-bottom: 28px;
+}
+
+.about-primary-btn {
+  display: inline-block;
+  background: #173b35;
+  color: white;
+  padding: 14px 22px;
+  border-radius: 7px;
+  font-weight: 700;
+}
+
+.about-primary-btn:hover {
+  background: #28584c;
+}
+
+.about-hero-image img,
+.story-image img {
+  display: block;
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.about-story {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 50px;
+  padding: 75px 7%;
+}
+
+.story-image img {
+  height: 370px;
+}
+
+.story-content h2 {
+  font-size: clamp(28px, 4vw, 40px);
+  line-height: 1.25;
+  color: #173b35;
+}
+
+.story-content > p:not(.about-label) {
+  line-height: 1.9;
+  color: #69736d;
+  margin-bottom: 18px;
+}
+
+.mission-section,
+.about-services {
+  padding: 70px 7%;
+  background: #faf7f0;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.section-title h2 {
+  color: #173b35;
+  font-size: clamp(28px, 4vw, 38px);
+}
+
+.section-title > p:last-child {
+  color: #737c76;
+  line-height: 1.7;
+}
+
+.mission-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+  max-width: 950px;
+  margin: auto;
+}
+
+.mission-card {
+  background: white;
+  border-radius: 13px;
+  padding: 35px;
+  text-align: center;
+  border: 1px solid #e8eae5;
+}
+
+.mission-icon {
+  font-size: 40px;
+}
+
+.mission-card h3 {
+  color: #173b35;
+  font-size: 23px;
+}
+
+.mission-card p {
+  color: #6e7771;
+  line-height: 1.8;
+}
+
+.about-services {
+  background: white;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.service-card {
+  padding: 27px 20px;
+  text-align: center;
+  border: 1px solid #e7eae5;
+  border-radius: 12px;
+  transition: 0.2s;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px #173b3512;
+}
+
+.service-icon {
+  font-size: 36px;
+}
+
+.service-card h3 {
+  color: #173b35;
+}
+
+.service-card p {
+  color: #6e7771;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.about-cta {
+  padding: 55px 7%;
+  text-align: center;
+  background: #173b35;
+  color: white;
+}
+
+.about-cta h2 {
+  font-size: clamp(25px, 4vw, 36px);
+}
+
+.about-cta p {
+  color: #d5e0d9;
+  line-height: 1.7;
+}
+
+.about-cta-btn {
+  display: inline-block;
+  padding: 14px 23px;
+  background: #d9a441;
+  color: #173b35;
+  border-radius: 7px;
+  font-weight: 700;
+  margin-top: 15px;
+}
+
+.about-cta-btn:hover {
+  background: #efbd60;
+}
+
+.about-footer {
+  padding: 35px 7% 20px;
+  background: #102b26;
+  color: #d5ded8;
+  text-align: center;
+}
+
+.about-footer h2 {
+  color: white;
+}
+
+.about-footer h2 span {
+  color: #d9a441;
+}
+
+.about-footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin: 25px 0;
+}
+
+.about-footer-links a {
+  color: #d5ded8;
+}
+
+.about-copyright {
+  border-top: 1px solid #ffffff20;
+  padding-top: 20px;
+  font-size: 12px;
+}
+
+@media (max-width: 900px) {
+  .about-header {
+    justify-content: center;
+  }
+
+  .about-hero,
+  .about-story {
+    gap: 30px;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .about-header {
+    padding: 18px 5%;
+  }
+
+  .about-nav {
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .about-hero,
+  .about-story {
+    grid-template-columns: 1fr;
+    padding: 45px 5%;
+  }
+
+  .about-hero-image img,
+  .story-image img {
+    height: 280px;
+  }
+
+  .mission-section,
+  .about-services {
+    padding: 45px 5%;
+  }
+
+  .mission-grid,
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mission-card {
+    padding: 25px;
+  }
+
+  .about-cta {
+    padding: 40px 5%;
+  }
+}
